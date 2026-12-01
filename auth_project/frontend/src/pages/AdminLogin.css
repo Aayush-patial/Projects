@@ -1,0 +1,57 @@
+.admin-login-view {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f3ef;
+}
+
+.admin-login-box {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  width: 320px;
+}
+
+.admin-login-box h1 {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  color: #2b2622;
+}
+
+.admin-login-box label {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #5b5349;
+}
+
+.admin-login-box input {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #d8d2c8;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.admin-login-box button {
+  margin-top: 1.3rem;
+  width: 100%;
+  background: #4a3f35;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-error {
+  color: #b3261e;
+  font-size: 0.85rem;
+  margin-top: 0.6rem;
+}

@@ -1,0 +1,129 @@
+.admin-dashboard {
+  background: #f5f3ef;
+  min-height: 100vh;
+}
+
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background: #4a3f35;
+  color: #fff;
+}
+
+.admin-topbar h1 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.admin-topbar button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.admin-panel {
+  background: #fff;
+  margin: 1.5rem 2rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+}
+
+.admin-panel h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+  color: #2b2622;
+}
+
+.admin-panel label {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #5b5349;
+}
+
+.admin-panel input,
+.admin-panel textarea {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #d8d2c8;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.admin-form-actions {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.admin-form-actions button {
+  margin-top: 1.3rem;
+  border: none;
+  border-radius: 5px;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-form-actions button[type='submit'] {
+  background: #4a3f35;
+  color: #fff;
+}
+
+.admin-cancel-btn {
+  background: #eee;
+  color: #333;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.admin-table th {
+  color: #5b5349;
+  font-weight: 600;
+}
+
+.admin-row-actions button {
+  margin-right: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.admin-edit-btn {
+  background: #e8e2d8;
+  color: #2b2622;
+}
+
+.admin-delete-btn {
+  background: #f4d9d6;
+  color: #8a1f16;
+}
+
+.admin-error {
+  color: #b3261e;
+  font-size: 0.85rem;
+  margin-top: 0.6rem;
+}
