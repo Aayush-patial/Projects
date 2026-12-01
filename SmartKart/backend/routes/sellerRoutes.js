@@ -1,0 +1,11 @@
+const express=require('express');
+const c=require('../controllers/sellerController');
+const {authMiddleware}=require('../middleware/authMiddleware');
+const router=express.Router();
+router.use(authMiddleware);
+router.post('/profile',c.createSellerProfile);
+router.patch('/profile',c.updateSellerProfile);
+router.get('/dashboard',c.getSellerDashboard);
+router.get('/products',c.listSellerProducts);
+router.get('/orders',c.listSellerOrders);
+module.exports=router;

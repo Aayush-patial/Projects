@@ -1,0 +1,2 @@
+const Product=require('../models/Product'); const ProductView=require('../models/ProductView');
+exports.getRecommendations=async(userId)=>{const views=await ProductView.find({user:userId}).sort('-createdAt').limit(30);const cats=[...new Set(views.map(v=>v.category).filter(Boolean))];const viewed=[...new Set(views.map(v=>String(v.product)))];const filter={isActive:true,_id:{$nin:viewed}};if(cats.length) filter.category={$in:cats};return Product.find(filter).sort({averageRating:-1,salesCount:-1,views:-1}).limit(8);};

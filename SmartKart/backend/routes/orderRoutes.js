@@ -1,0 +1,2 @@
+const router=require('express').Router(); const c=require('../controllers/orderController'); const {authMiddleware}=require('../middleware/authMiddleware');
+router.use(authMiddleware); router.post('/',c.createOrder); router.post('/verify-payment',c.verifyPayment); router.post('/:id/abandon-payment',c.abandonPayment); router.get('/my',c.getMyOrders); router.get('/:id/track',c.trackOrder); router.patch('/:id/status',c.updateOrderStatus); router.patch('/:id/cancel',c.cancelOrder); module.exports=router;

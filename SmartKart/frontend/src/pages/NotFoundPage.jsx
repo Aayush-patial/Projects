@@ -1,0 +1,1 @@
+export default function NotFoundPage({navigate}){return <main style={{padding:'80px 20px',textAlign:'center'}}><h1 style={{fontSize:'4rem'}}>404</h1><h2>Page not found</h2><p>The page you requested does not exist.</p><button className="btn-primary" onClick={()=>navigate('/')}>Go Home</button></main>}

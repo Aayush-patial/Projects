@@ -1,0 +1,1 @@
+const router=require('express').Router(); const c=require('../controllers/returnController'); const {authMiddleware}=require('../middleware/authMiddleware'); router.use(authMiddleware); router.post('/',c.create); router.get('/my',c.mine); router.get('/',c.all); router.patch('/:id',c.update); module.exports=router;

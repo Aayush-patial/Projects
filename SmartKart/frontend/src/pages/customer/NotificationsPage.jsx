@@ -1,0 +1,2 @@
+import {useEffect,useState} from 'react';import {notificationApi} from '../../services/api';import {useAuth} from '../../context/AuthContext';
+export default function NotificationsPage(){const {token}=useAuth();const [items,setItems]=useState([]);useEffect(()=>{if(token)notificationApi.mine(token).then(d=>setItems(d.notifications||[]))},[token]);return <div className="container"><h1>Notifications</h1>{items.length?items.map(n=><div className="notification-card" key={n._id}><b>{n.title}</b><p>{n.message}</p></div>):<p>No notifications yet.</p>}</div>}

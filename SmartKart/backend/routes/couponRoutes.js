@@ -1,0 +1,1 @@
+const router=require('express').Router();const {authMiddleware,adminMiddleware}=require('../middleware/authMiddleware');const c=require('../controllers/couponController');router.post('/validate',c.validateCoupon);router.get('/',authMiddleware,adminMiddleware,c.listCoupons);router.post('/',authMiddleware,adminMiddleware,c.createCoupon);module.exports=router;
